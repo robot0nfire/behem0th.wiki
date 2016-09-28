@@ -5,7 +5,7 @@ provides all necessary methods for embedding behem0th into applications.
 
 Instance methods
 ^^^^^^^^^^^^^^^^
-`__init__(**kwargs)`::
+`\\__init__(**kwargs)`::
 Optional parameters:
   * path: Which folder should be synced (default: current working directory)
   * folder: Name of folder where behem0th will store its own data +
