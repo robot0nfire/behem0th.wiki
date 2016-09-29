@@ -11,18 +11,19 @@ Optional parameters:
   * folder: Name of folder where behem0th will store its own data +
 (default: .behem0th, will be created in the folder which should be synced)
 
-`listen([port=DEFAULT_PORT])`::
-Starts a behem0th server instance on `port`. +
-`DEFAULT_PORT` is 3078
-
-`connect(host[, port=DEFAULT_PORT])`::
-Connects to behem0th server on `host`.
+`start([port=DEFAULT_PORT])`::
+Starts a behem0th server instance on `port`. (`DEFAULT_PORT` is 3078) +
+Also, it will try to discover other behem0th peers on the network +
+and connect to them automatically.
 
 `disconnect()`::
-Disconnects from all connected clients and shuts down the local server.
+Disconnects from all connected peers and shuts down the local server.
 
 `list_files()`::
-Lists all files which are being synced between connected clients.
+Returns a `list` with filenames which are being currently synced between connected peers.
 
 `get_file(path)`::
-Opens a file for reading/writing and returns a file-object as returned by `open()`.
+Opens a file for reading/writing and returns a `file-object` as returned by `open()`.
+
+`list_peers()`::
+Returns a `list` with IP-addresses of connected peers.
