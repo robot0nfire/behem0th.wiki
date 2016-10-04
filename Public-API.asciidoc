@@ -11,10 +11,11 @@ Optional parameters:
   * folder: Name of folder where behem0th will store its own data +
 (default: .behem0th, will be created in the folder which should be synced)
 
-`start([port=DEFAULT_PORT])`::
-Starts a behem0th server instance on `port`. (`DEFAULT_PORT` is 3078) +
-Also, it will try to discover other behem0th peers on the network +
-and connect to them automatically.
+`connect(host, [port=DEFAULT_PORT])`::
+Connect to a behem0th server instance on `host:port`. (`DEFAULT_PORT` is 3078)
+
+`listen([port=DEFAULT_PORT])`::
+Starts a behem0th server instance on `port`. (`DEFAULT_PORT` is 3078)
 
 `disconnect()`::
 Disconnects from all connected peers and shuts down the local server.
