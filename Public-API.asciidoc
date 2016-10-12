@@ -17,8 +17,9 @@ Connect to a behem0th server instance on `host:port`. (`DEFAULT_PORT` is 3078)
 `listen([port=DEFAULT_PORT])`::
 Starts a behem0th server instance on `port`. (`DEFAULT_PORT` is 3078)
 
-`disconnect()`::
-Disconnects from all connected peers and shuts down the local server.
+`close()`::
+Disconnects from all connected peers, shuts down the local server and +
+saves the local database to disk.
 
 `list_files()`::
 Returns a `list` with filenames which are being currently synced between connected peers.
