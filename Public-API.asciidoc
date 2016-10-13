@@ -21,11 +21,11 @@ Starts a behem0th server instance on `port`. (`DEFAULT_PORT` is 3078)
 Disconnects from all connected peers, shuts down the local server and +
 saves the local database to disk.
 
-`list_files()`::
+`get_files()`::
 Returns a `list` with filenames which are being currently synced between connected peers.
 
-`get_file(path)`::
+`open_file(path)`::
 Opens a file for reading/writing and returns a `file-object` as returned by `open()`.
 
-`list_peers()`::
+`get_peers()`::
 Returns a `list` with IP-addresses of connected peers.
