@@ -1,1 +1,1 @@
-<img src="http://i.imgur.com/GDeZSK7.png" width="250" height="140"/>
+<img src="https://i.imgur.com/6cmkpeg.png" width="253" height="107"/>
